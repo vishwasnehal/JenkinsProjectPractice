@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "jenkinprojectpractice",
+=======
+  "name": "jenkinproject",
+>>>>>>> 1fc67c6770882e3842d0aa9baa408e4b23b036a7
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
