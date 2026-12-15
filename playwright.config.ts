@@ -12,11 +12,9 @@ import { defineConfig, devices } from '@playwright/test';
  * See https://playwright.dev/docs/test-configuration.
  */
 export default defineConfig({
-<<<<<<< HEAD
+
   testDir: './tests',
-=======
-  testDir: './yes',
->>>>>>> 1fc67c6770882e3842d0aa9baa408e4b23b036a7
+
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
@@ -34,18 +32,9 @@ export default defineConfig({
   ],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
-<<<<<<< HEAD
-
     screenshot:'only-on-failure',
     video :'retain-on-failure',
 
-    
-=======
-        screenshot:'only-on-failure',
-        video:'retain-on-failure',
-
-
->>>>>>> 1fc67c6770882e3842d0aa9baa408e4b23b036a7
     /* Base URL to use in actions like `await page.goto('')`. */
     // baseURL: 'http://localhost:3000',
 

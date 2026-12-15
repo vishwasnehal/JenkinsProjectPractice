@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-
-=======
->>>>>>> 1fc67c6770882e3842d0aa9baa408e4b23b036a7
 import { test, expect } from '@playwright/test';
 
 test.describe('E2E - Add to cart', () => {
